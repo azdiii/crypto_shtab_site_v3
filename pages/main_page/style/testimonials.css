@@ -1,0 +1,87 @@
+.header-testimonials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: clamp(15px, 1.4vw, 40px);
+}
+
+.testimonials-container {
+    display: flex;
+    font-family: 'Geologica';
+    justify-content: space-around;
+    background-image: radial-gradient(45% 50% at 50% 60%, rgba(58, 77, 25, 0.6) 0%, rgba(3, 8, 0, 0) 100%);
+    overflow: hidden;
+    gap: 2rem;
+}
+
+
+.testimonial-card {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+@media (max-width: 768px) {
+    .testimonials-container {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .testimonial-card {
+        align-items: center;
+        max-width: clamp(250px, 60vw, 550px);
+    }
+}
+
+.profile-pic img {
+    width: clamp(100px, 10vw, 250px);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .profile-pic img {
+        width: clamp(50px, 5vw, 100px);
+    }
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.testimonial-name {
+    font-weight: 100;
+    font-size: clamp(17px, 1.6vw, 40px);
+}
+
+.country {
+    color: #888;
+    font-weight: 100;
+    font-size: clamp(17px, 1.6vw, 40px);
+}
+
+.quote {
+    font-size: clamp(17px, 1.6vw, 40px);
+    /* line-height: 1.5; */
+    font-weight: 100;
+    color: #eee;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+.testimonial-name {
+    font-size: 15px;
+}
+
+.country {
+    font-size: 15px;
+}
+
+.quote {
+       font-size: 15px;
+}
+}

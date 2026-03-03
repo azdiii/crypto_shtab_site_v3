@@ -1,0 +1,548 @@
+@font-face {
+    font-family: 'Oswald';
+    src: url('../fonts/Oswald.ttf');
+}
+
+@font-face {
+    font-family: 'Geologica';
+    src: url('../fonts/Geologica.ttf');
+}
+
+@font-face {
+    font-family: "inter";
+    src: url('../fonts/Inter.ttf');
+}
+
+/* ====== БАЗА ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    }
+
+.hero {
+    position: relative;
+    background: linear-gradient(90deg, #07150c 0%, #0e2f17 50%, #0c3a1d 100%);
+    overflow: hidden;
+}
+
+.container-hero {
+    width: 100%;
+    max-width: 2560px;
+    margin: 0 auto;
+}
+
+.header-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 clamp(55px, 7vw, 110px);
+    margin: clamp(15px, 2vw, 3.5rem) 0;
+}
+
+.logo-img img {
+    height: clamp(40px, 3.5vw, 8rem);
+}
+
+.we-in-telegram {
+    position: relative;
+    display: flex;
+    font-family: 'Geologica';
+    align-items: center;
+    gap: clamp(10px, 0.5vw, 1.8rem);
+    padding: 10px 18px;
+    background: transparent;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #0084FF;
+    font-size: clamp(14px, 1.2vw, 2.5rem);
+    transition: 0.3s;
+    z-index: 1;
+}
+
+.we-in-telegram::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 110%;
+    height: 140%;
+    background: black;
+    filter: blur(8px);
+    opacity: 0.75;
+    border-radius: 30%;
+    z-index: -1;
+    transition: 0.3s;
+}
+
+.we-in-telegram:hover::before {
+    opacity: 1;
+    filter: blur(20px);
+    width: 120%;
+}
+
+.we-in-telegram img {
+    width: clamp(18px, 2vw, 2rem);
+    display: block;
+}
+
+/* ====== ОСНОВНОЙ БЛОК ====== */
+
+.middle-spase-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: clamp(55px, 7vw, 350px);
+    gap: clamp(10px, 1vw, 30px);
+}
+
+/* ====== ТЕКСТ ====== */
+
+.filling-hero {
+    max-width: 40%;
+}
+
+.title-hero {
+    font-size: clamp(42px, 4vw, 6rem);
+    font-family: 'Oswald';
+
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.line img {
+    width: 220px;
+    margin-bottom: 20px;
+}
+
+.description-hero {
+    font-size: clamp(16px, 1.5vw, 2.2rem);
+    font-family: 'Geologica';
+    font-weight: 200;
+    line-height: 1.6;
+    color: #b7cbbf;
+    margin-bottom: 30px;
+}
+
+/* ====== КНОПКА ====== */
+
+.button-request {
+    background: #B7FF00;
+    color: #000;
+    border: none;
+    font-size: clamp(10px, 1.3vw, 2rem);
+    padding: clamp(8px, 1.2vw, 16px) clamp(20px, 2.1vw, 40px);
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 2vw, 30px);
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2ee36b;
+}
+
+/* ====== КАРТИНКА ====== */
+
+.hero__image {
+    position: relative;
+}
+
+.hero__image img {
+    width: clamp(580px, 35vw, 60rem);
+    max-width: 100%;
+    position: relative;
+    /* right: -60px; чтобы немного выходила вправо */
+}
+
+/* ====== НИЖНИЙ БЛОК ЦЕН ====== */
+
+.cripto-price {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* position: absolute; */
+
+    /* bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%); */
+}
+
+.cripto-price img {
+    max-width: 1000px;
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+#fast-start {
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+}
+
+.container-fast-start {
+    width: 100%;
+    display: flex;
+    padding: clamp(30px, 2.5vw, 5rem) clamp(55px, 7vw, 110px) clamp(10px, 1vw, 2rem) 0;
+    gap: clamp(10px, 1vw, 30px);
+    /* align-items: center; */
+    justify-content: space-between;
+    max-width: 2560px;
+}
+
+.img-btc {
+    /* flex: 1; */
+}
+
+.img-btc img {
+    /* max-width: 100%;*/
+    width: clamp(500px, 42vw, 50rem);
+    height: auto;
+}
+
+.fast-start-info {
+    flex: 1.2;
+    max-width: 50%;
+}
+
+.fast-start__title {
+    font-family: "Oswald";
+    font-size: clamp(40px, 3.5vw, 6rem);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: clamp(15px, 1vw, 40px);
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: #ccff00;
+}
+
+.fast-start__text {
+    font-family: 'Geologica';
+    font-size: clamp(18px, 1.7vw, 2.2rem);
+    line-height: 1.1;
+    font-weight: 200;
+    color: #cccccc;
+    margin-bottom: clamp(15px, 1vw, 40px);
+}
+
+.main-button {
+    background-color: #ccff00;
+    color: #000;
+    border: none;
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.main-button:hover {
+    background-color: #b3e600;
+    transform: translateY(-2px);
+}
+
+.arrow {
+    font-size: clamp(10px, 1.4vw, 2rem);
+}
+
+
+
+
+
+.our-project {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-our-project {
+    width: 100%;
+    max-width: 2560px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: clamp(30px, 2.5vw, 5rem) clamp(55px, 7vw, 110px) clamp(10px, 1vw, 2rem) 0;
+    max-width: 2560px;
+}
+
+.our-project-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-info-litle {
+    font-family: 'Oswald';
+    font-size: 48px;
+}
+
+.project-info-text {
+    font-family: 'Geologica';
+    font-size: 22px;
+}
+
+
+
+
+
+/* МАШТАБ ПРОЕКТА  */
+/* ======================= */
+
+.our-project-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    gap: 0;
+    height: max-content;
+    background-image: url("../assets/fons/our-project-stats-fon.webp");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+}
+
+.our-project-stats>div {
+    padding: 40px 20px;
+    text-align: center;
+    /* Основной цвет линии с прозрачностью */
+    border-right: 1px solid rgba(0, 200, 255, 0.3);
+    border-bottom: 1px solid rgba(0, 200, 255, 0.3);
+    /* Эффект легкого свечения линий */
+    box-shadow: inset -1px -1px 10px rgba(0, 200, 255, 0.05);
+}
+
+/* Убираем правую границу у каждой 3-й колонки */
+.our-project-stats>div:nth-child(3n) {
+    border-right: none;
+}
+
+/* Убираем нижнюю границу у последних трех элементов */
+.our-project-stats>div:nth-last-child(-n+3) {
+    border-bottom: none;
+}
+
+
+/* Выбираем третий блок (где $6M+) */
+.our-project-stats>.our-earn {
+    position: relative;
+    overflow: hidden;
+    /* Основное фоновое свечение из НИЖНЕГО ЛЕВОГО угла */
+    background: radial-gradient(circle at 5% 95%,
+            rgba(0, 200, 255, 0.2) 0%,
+            rgba(0, 200, 255, 0.08) 30%,
+            rgba(0, 200, 255, 0) 60%);
+}
+
+/* Мягкое размытое пятно для глубины */
+.our-project-stats>.our-earn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Точка 0% 100% — это левый нижний край */
+    background: radial-gradient(600px circle at 0% 100%,
+            rgba(0, 200, 255, 0.1),
+            transparent 80%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Чтобы текст не «проваливался» под свечение */
+.our-project-stats>.our-earn * {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+
+
+.numb-stat {
+    font-family: 'inter';
+    font-weight: 700;
+    font-size: 42px;
+}
+
+
+.text-stat {
+    font-family: 'inter';
+    font-weight: 400;
+    font-size: 18px;
+}
+
+/* ======================= */
+
+
+
+
+
+
+
+/* believers-us */
+.container-believers-us {
+        display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* .believers-us-info {
+    width: 50%;
+} */
+
+.believers-us-title {
+    text-transform: lowercase;
+    font-family: 'Oswald';
+    font-size: 64px;
+    font-weight: 400;
+}
+
+.believers-us-text{
+    font-family: 'Geologica';
+    font-size: 22px;
+    font-weight: 100;
+}
+
+.absolute-apple {
+  position: absolute; /* This is the key */
+  right: 0;           /* Sticks it to the right edge */
+  bottom: 0;          /* Sticks it to the bottom edge */
+  width: 50%;         /* Adjust size as needed */
+  max-height: 90%;    /* Prevents it from clipping too much */
+  object-fit: contain;
+  pointer-events: none; /* Allows users to click things "behind" the image */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.calculator {
+  max-width: 800px;
+  padding: 40px;
+}
+
+/* Сетка верхней части */
+.calc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+h1 { font-size: 24px; text-transform: uppercase; width: 60%; }
+.highlight { color: #ccff00; }
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 250px;
+}
+
+input {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 15px;
+  color: #fff;
+  text-align: right;
+  font-size: 18px;
+}
+
+.btn-calc {
+  background: #ccff00;
+  border: none;
+  border-radius: 25px;
+  padding: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Карточка результата */
+.result-card {
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Общий стиль для обеих плашек */
+.label {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box; /* Чтобы padding не раздувал ширину */
+}
+
+/* Устанавливаем базовую ширину для синей плашки */
+.label.blue {
+  background: #1a2b4d;
+  color: #7da0ff;
+  width: 150px; /* Базовая единица */
+}
+
+/* Устанавливаем ширину в 2 раза больше для зеленой */
+.label.green {
+  background: #2d3615;
+  color: #ccff00;
+  width: 300px; /* 150 * 2 */
+}
+
+.value, .main-value { font-size: 24px; font-weight: bold; }
+.profit { color: #ccff00; margin-left: 15px; }
+
+
+
+

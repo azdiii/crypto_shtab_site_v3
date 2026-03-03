@@ -1,0 +1,186 @@
+.calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: clamp(10px, 2vw, 1.5rem);
+}
+
+@media (max-width: 768px) {
+    .container.calculator-box {
+        padding: 10px 15px;
+    }
+
+    .calc-header {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+.calc-header-title.title {
+    line-height: 1.1;
+    padding-right: clamp(10px, 1vw, 1rem);
+}
+
+@media (max-width: 768px) {
+    .calc-header-title.title {
+        padding-right: 0px;
+        padding-bottom: clamp(10px, 1vw, 1rem);
+        ;
+    }
+
+}
+
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: clamp(150px, 15vw, 400px);
+}
+
+
+#investInput {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: clamp(18px, 1.8vw, 2.5rem);
+    text-align: right;
+    font-weight: 600;
+    outline: none;
+    width: 100%;
+}
+
+.btn-calc {
+    background-color: #ccff00;
+    /* Ярко-салатовый цвет */
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    /* Сильное скругление */
+    padding: 15px;
+    font-size: clamp(15px, 1.3vw, 2rem);
+    font-weight: 400;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+
+
+
+.main-wrapper {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+
+.result-card {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: clamp(30px, 2.2vw, 4rem);
+    background: #0d0d0d;
+    border: 1px solid #2a2a2a;
+    border-radius: clamp(24px, 1.5vw, 5rem);
+    padding: clamp(25px, 2.4vw, 5.5rem);
+    display: flex; 
+    flex-direction: column;
+    gap: clamp(15px, 1.5vw, 45px);
+    
+    width: fit-content;
+}
+
+@media (max-width: 768px) {
+    .result-card {
+        font-size: 24px;
+        padding: 20px;
+        align-items: flex-start; 
+    }
+}
+
+.result-row {
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 2vw, 60px);
+}
+
+.label {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+    /* min-width: 250px; */
+    text-align: left;
+}
+@media (max-width: 768px) {
+.label {
+    padding: 6px 10px;
+    min-width: max-content;
+}
+}
+
+.label.blue {
+    background: linear-gradient(to bottom, #1e3a8a, #1e40af);
+    border: 1px solid #3b82f6;
+    color: #e5e7eb;
+}
+
+.label.green {
+    background: linear-gradient(to bottom, #3f6212, #4d7c0f);
+    border: 1px solid #84cc16;
+    color: #e5e7eb;
+}
+
+.value {
+    color: #d1d5db;
+    /* font-size: 32px; */
+    font-weight: 600;
+}
+
+.value-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.main-value {
+    color: #f3f4f6;
+    font-weight: 600;
+}
+
+.profit {
+    color: #84cc16;
+    font-weight: 600;
+}
+
+
+
+.input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 15px 20px;
+} 
+
+
+/* Убираем стрелочки у input type="number" */
+#investInput::-webkit-outer-spin-button,
+#investInput::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Символ валюты */
+.currency-symbol {
+    color: #fff;
+    font-size: clamp(18px, 1.8vw, 2.5rem);
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+
+.btn-calc:hover {
+    opacity: 0.9;
+}

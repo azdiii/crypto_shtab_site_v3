@@ -1,0 +1,343 @@
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: clamp(20px, 2vw, 60px);
+}
+
+.modal-content {
+  display: flex;
+  background-image: url('../assets/fons/modal-green-fon.webp');
+  background-size: cover;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  padding: clamp(30px, 5vw, 3.5rem);
+  border-radius: 30px;
+  max-width: 2560px;
+  position: relative;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+.modal-form{
+display: flex;  
+}
+
+.modal-left {
+  padding-left: clamp(50px, 4vw, 80px);
+}
+
+@media (max-width: 768px) {
+  .modal-left {
+    padding-left: 0px;
+  }
+}
+
+.modal-title.title {
+  line-height: 1.1;
+  font-weight: 200;
+  font-size: (42px, 4vw, 84px);
+}
+
+.modal-subtitle.subtitle {
+  line-height: 1.1;
+  font-weight: 200;
+}
+
+
+@media (max-width: 768px) {
+  .modal-title.title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 460px) {
+  .modal-title.title {
+    font-size: 26px;
+  }
+}
+
+.modal-left-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: clamp(30px, 3vw, 50px);
+}
+
+@media (max-width: 768px) {
+  .modal-left-info {
+    padding-bottom: 15px;
+  }
+}
+
+.desktop-br {
+  display: inline;
+}
+
+
+.modal__form {
+  /* background-image: url('../assets/fons/imput-phone.webp'); */
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 1.5vw, 30px);
+}
+
+.modal__form input {
+  width: 100%;
+
+  padding: clamp(8px, 0.7vw, 16px) clamp(10px, 1vw, 20px);
+  background: #8787874d;
+  border: none;
+  border-radius: 20px;
+  font-size: clamp(16px, 1.1vw, 1.7rem);
+  color: white;
+  outline: none;
+  box-sizing: border-box;
+  transition: padding-left 0.3s ease, box-shadow 0.2s;
+}
+
+@media (max-width: 768px) {
+  .modal__form input {
+    font-size: 12px;
+  }
+}
+
+.modal__form input::placeholder {
+  color: #999;
+}
+
+
+/* ================= PHONE INPUT ================= */
+
+.modal__phone-wrap {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: #8787874d;
+  border-radius: 20px;
+  padding: 0 clamp(10px, 1vw, 20px);
+  position: relative;
+  box-sizing: border-box;
+}
+
+.phone-flag {
+  flex: 0 0 auto;
+  height: clamp(12px, 1vw, 24px);
+  margin-right: 0.6em;
+}
+
+#modal-phone {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: clamp(8px, 0.7vw, 16px) 0;
+  font-size: clamp(16px, 1.1vw, 1.7rem);
+  color: white;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  #modal-phone {
+    font-size: 12px;
+  }
+}
+
+.modal__phone-error {
+  /* position: absolute;
+  top: 100%;
+  left: 5px;
+  margin-top: 4px; */
+  font-size: clamp(16px, 1.1vw, 1.7rem);
+  color: #ff4d4d;
+}
+
+@media (max-width: 768px) {
+  .modal__phone-error {
+    font-size: 12px;
+  }
+}
+
+/* ================= BUTTON ================= */
+
+.modal__submit {
+  /* height: 56px; */
+  /* margin-top: 1.5em; */
+  max-width: 300px;
+  width: fit-content;
+  background: #B7FF00;
+  color: black;
+  border: none;
+  border-radius: 20px;
+  font-size: clamp(16px, 1.1vw, 1.7rem);
+  padding: clamp(10px, 1vw, 20px) clamp(20px, 2vw, 40px);
+
+  font-weight: 700;
+  cursor: pointer;
+  /* width: 100%; */
+  transition: 0.2s ease;
+}
+
+@media (max-width: 768px) {
+  .modal__submit {
+    font-size: 12px;
+  }
+}
+
+
+.modal__submit:hover {
+  background: #4f6c04;
+}
+
+.modal__submit:active {
+  transform: scale(0.98);
+}
+
+
+/* ================= CLOSE BUTTON ================= */
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: clamp(28px, 2.6vw, 56rem);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.close-btn:hover {
+  color: rgb(255, 0, 0);
+  background-color: rgba(255, 255, 255, 0);
+}
+
+
+/* ================= RIGHT IMAGE ================= */
+
+.modal-right-img {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.modal-right-img img {
+  height: clamp(200px, 28vw, 690px);
+}
+
+@media (max-width: 900px) {
+  .modal-right-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .modal-left {
+    padding-left: 0px;
+  }
+}
+
+@media (max-width: 800px) {
+  .modal-right-img {
+    display: none;
+
+  }
+}
+
+
+
+
+
+
+
+
+
+.modal-result{
+display: flex;
+}
+
+.modal-result {
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    gap: clamp(10px, 1vw, 25px);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    /* min-height: 400px; */
+}
+
+.modal-result-left {
+    flex: 1;
+    z-index: 2;
+}
+
+
+.modal-result-info{
+padding: clamp(50px, 4.5vw, 100px) 0px;
+}
+/* Заголовок: Крупный, жирный, капсом */
+.modal-result-title {
+    font-family: 'Geologica';
+    font-weight: 300;
+    text-transform: uppercase;
+    margin-bottom: clamp(10px, 1vw, 20px);
+    line-height: 1.1;
+}
+
+/* Подзаголовок */
+.modal-result-subtitle {
+    /* font-size: 18px; */
+    line-height: 1.2;
+    margin-bottom: clamp(20px, 2vw, 40px);
+    opacity: 0.9;
+}
+
+/* Текст с таймером */
+.modal-result-text {
+font-size: clamp(16px, 1.5vw, 2.2rem);
+      font-family: 'Montserrat';
+    line-height: 1.5;
+}
+
+/* Делаем число 15-30 жирным, если обернешь его в <span> */
+.modal-result-text span {
+    font-weight: 700;
+}
+
+/* Блок с картинкой */
+/* .modal-right-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 1;
+}
+
+.modal-right-img img {
+    max-width: 120%; 
+    height: auto;
+    object-fit: contain;
+} */
+
+.modal-right-img.result    {
+  display: flex;
+    align-items: center;
+
+}
+
+/* Адаптив для мобилок */
+@media (max-width: 768px) {
+
+    .modal-right-img img {
+       display: none;
+    }
+}
+.modal-result {
+  display: none;
+}

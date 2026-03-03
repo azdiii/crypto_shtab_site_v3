@@ -1,0 +1,93 @@
+.container.believers-us {
+    background-image: url('../assets/pics/lineRock.webp');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0
+}
+
+@media (max-width: 768px) {
+    .container.believers-us {
+        padding: 10px 15px;
+    }
+}
+
+.believers-info-and-img {
+    display: flex;
+}
+
+.believers-us-partners-img img {
+    width: clamp(250px, 24.5vw, 750px);
+}
+
+.believers-us-img img {
+    width: clamp(400px, 35vw, 900px);
+}
+
+.believers-us-partners-img.phone {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .believers-us-partners-img img {
+        width: clamp(100px, 24.5vw, 250px);
+    }
+
+    .believers-us-img img {
+        width: clamp(260px, 35vw, 400px);
+    }
+}
+
+@media (max-width: 768px) {
+    .believers-us-img img {
+        display: none;
+    }
+
+    .believers-us-partners-img.pc {
+        display: none;
+    }
+
+    .believers-us-partners-img.phone {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.believers-us-title {
+    line-height: 1;
+}
+
+.believers-us-text {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, 1vw, 2rem);
+    padding: clamp(10px, 1vw, 30px) clamp(10px, 1.9vw, 2rem) clamp(10px, 1vw, 30px) clamp(55px, 7vw, 350px);
+}
+
+@media (max-width: 768px) {
+    .believers-us-text {
+        padding: 0px;
+        text-align: center;
+    }
+
+
+    .believers-us-title {
+        padding-bottom: clamp(10px, 1vw, 20px);
+
+    }
+
+}
+
+.absolute-apple {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    max-height: 90%;
+    object-fit: contain;
+    pointer-events: none;
+}

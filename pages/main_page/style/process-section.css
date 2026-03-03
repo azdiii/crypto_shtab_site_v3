@@ -1,0 +1,151 @@
+.process-section-box{
+  background-image: url('../assets/fons/process-section-yellow-fone.webp');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.process-title {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+
+  /* font-weight: 300; */
+  line-height: 1.1;
+  padding-bottom: clamp(20px, 1vw, 5rem);
+}
+
+.process-steps {
+  font-family: 'Geologica';
+  display: flex;
+  flex-direction: column;
+  gap: clamp(30px, 2.5vw, 5rem);
+}
+
+.process-step {
+  display: flex;
+  align-items: center;
+  gap: clamp(25px, 2vw, 5rem);
+}
+
+.process-step-number {
+  /* width: clamp(40px, 2.8vw, 8rem); */
+  padding: clamp(10px, 1vw, 20px) clamp(20px, 2vw, 40px);
+  aspect-ratio: 1;
+  background: #b4ff00;
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: clamp(18px, 1.8vw, 4rem);
+}
+
+@media (max-width: 1024px) {
+  .process-step-number {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .process-step-number {
+    font-size: 16px;
+  }
+
+}
+
+@media (max-width: 440px) {}
+
+.process-step-card {
+  flex: 1;
+background: rgb(63 63 63 / 35%);
+  padding: clamp(25px, 2vw, 3.5rem) clamp(40px, 3.5vw, 100px);
+  border-radius: clamp(40px, 4vw, 15rem);
+  backdrop-filter: blur(10px);
+}
+
+.process-step-title {
+
+  font-size: clamp(28px, 2vw, 60px);
+  letter-spacing: 1.2px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+
+.process-step-text {
+  font-size: clamp(20px, 1.6vw, 40px);
+  opacity: 0.7;
+}
+
+@media (max-width: 1024px) {
+  .process-step-card {
+
+    padding: 20px 30px;
+  }
+
+  .process-step-title {
+    font-size: 24px;
+
+  }
+
+  .process-step-text {
+    font-size: 18px;
+
+  }
+}
+
+@media (max-width: 768px) {
+
+  .process-step-card {
+
+    padding: 20px 30px;
+  }
+
+  .process-step-title {
+    font-size: 22px;
+
+  }
+
+  .process-step-text {
+    font-size: 16px;
+
+  }
+}
+
+@media (max-width: 450px) {
+
+  .process-step-card {
+
+    padding: 15px 25px;
+  }
+
+  .process-step-title {
+    font-size: 18px;
+
+  }
+
+  .process-step-text {
+    font-size: 12px;
+
+  }
+}
+
+.process-step-btn {
+  margin-top: 20px;
+  font-size: clamp(12px, 1vw, 2rem);
+  background: #b4ff00;
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.button-request.top {
+  margin-top: 20px;
+}
+
+.process-step-btn:hover {
+  background: #d4ff4d;
+}

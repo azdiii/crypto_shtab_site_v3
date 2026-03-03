@@ -1,0 +1,343 @@
+.hero {
+    position: relative;
+    background:
+        linear-gradient(180deg, transparent 0%, #000 100%),
+        linear-gradient(90deg, #07150c 0%, #0e2f17 50%, #0c3a1d 100%);
+    color: #fff;
+    overflow: hidden;
+}
+
+.container.hero-box {
+    padding: clamp(15px, 2vw, 3.5rem) 0px clamp(15px, 2vw, 3.5rem) clamp(55px, 7vw, 350px);
+}
+
+@media (max-width: 768px) {
+    .container.hero-box {
+        padding: 10px 15px;
+    }
+}
+
+.header-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: clamp(20px, 2vw, 4rem);
+    padding-right: clamp(55px, 6vw, 350px);
+}
+
+@media (max-width: 768px) {
+    .header-hero {
+        padding-bottom: 15px;
+        padding-right: 20px;
+    }
+}
+
+
+.logo-img img {
+    height: clamp(25px, 3vw, 5rem);
+}
+
+@media (max-width: 768px) {
+    .logo-img img {
+        height: 20px;
+    }
+}
+
+.we-in-telegram {
+    position: relative;
+    display: flex;
+    font-family: 'Geologica';
+    align-items: center;
+    gap: clamp(10px, 0.5vw, 1.8rem);
+    padding: clamp(10px, 0.8vw, 2rem) clamp(18px, 1.3vw, 3rem);
+    background: transparent;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #0084FF;
+    transition: 0.3s;
+    z-index: 1;
+}
+
+
+.we-in-telegram::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 110%;
+    height: 140%;
+    background: black;
+    filter: blur(8px);
+    opacity: 0.75;
+    border-radius: 30%;
+    z-index: -1;
+    transition: 0.3s;
+}
+
+.we-in-telegram:hover::before {
+    opacity: 1;
+    filter: blur(20px);
+    width: 120%;
+}
+
+.we-in-telegram img {
+    width: clamp(12px, 2vw, 3rem);
+    display: block;
+}
+
+.we-in-telegram-text {
+    color: #0088cc;
+    font-weight: bold;
+    font-size: clamp(14px, 1vw, 1.8rem);
+    font-family: sans-serif;
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    .we-in-telegram {
+        padding: 8px 14px;
+    }
+
+    .we-in-telegram img {
+        width: 15px;
+    }
+
+    .we-in-telegram-text {
+        font-size: 0.7rem;
+        margin-left: 5px;
+
+    }
+}
+
+@media (max-width: 430px) {
+    .we-in-telegram img {
+        width: 20px;
+    }
+
+    .we-in-telegram-text {
+        display: none;
+    }
+}
+
+
+.middle-spase-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(10px, 1vw, 30px);
+}
+
+@media (max-width: 768px) {
+    .middle-spase-hero {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 430px) {}
+
+
+.hero-title.title {
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    line-height: 1.6;
+    color: #b7cbbf;
+    margin-bottom: clamp(15px, 1.4vw, 30px);
+}
+
+@media (max-width: 768px) {
+    .hero-title.title {
+        /* display: flex; */
+        /* flex-direction: column; */
+        /* align-items: center; */
+        text-align: center;
+    }
+
+    .hero-subtitle.subtitle {
+        text-align: center;
+    }
+
+    .line-hero {
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero__image {
+        display: none;
+    }
+}
+
+.inter-hero {
+    display: flex;
+    gap: clamp(15px, 2vw, 45px);
+}
+
+.button-request-img img {
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+
+    .inter-hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .button-request-img img {
+        display: none;
+    }
+}
+
+
+
+
+.hero__image {
+    position: relative;
+}
+
+.hero__image img {
+    width: clamp(540px, 50vw, 65rem);
+    max-width: 100%;
+    position: relative;
+}
+@media (max-width: 1024px) {
+    .hero__image img {
+        width: 350px;
+    }
+
+}
+@media (max-width: 768px) {
+    .hero__image img {
+        display: none;
+        width: 800px;
+    }
+
+}
+
+
+
+#crypto-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: clamp(20px, 3.5vw, 100px) 0;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    #crypto-container {
+        padding: 10px 0;
+    }
+}
+
+.ticker-track {
+    display: flex;
+    padding-right: 15px;
+    gap: clamp(10px, 1.5vw, 10rem);
+    animation: scroll-ticker var(--speed, 30s) linear infinite;
+    will-change: transform;
+}
+
+.crypto-item {
+    background: #121212;
+    color: white;
+    border-radius: 50px;
+    padding: clamp(10px, 1.5vw, 2rem) clamp(18px, 2vw, 5rem);
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 0.8vw, 60px);
+    min-width: max-content;
+    font-family: sans-serif;
+}
+
+.coin-icon {
+    width: clamp(32px, 3vw, 96px);
+    aspect-ratio: 1 / 1;
+}
+
+@media (max-width: 768px) {
+    .coin-icon {
+        width: 20px;
+    }
+}
+
+.name-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.coin-name {
+    font-weight: bold;
+    font-size: clamp(14px, 1.5vw, 40px);
+}
+
+.coin-symbol-badge {
+    color: #63b3ed;
+    background: #2d3748;
+    font-size: clamp(10px, 1vw, 1.7rem);
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.price-details {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.price {
+    font-size: clamp(14px, 1.2vw, 30px);
+    font-weight: 500;
+}
+
+.change {
+    font-size: clamp(14px, 1.2vw, 30px);
+}
+
+@media (max-width: 768px) {
+.coin-name {
+
+    font-size: 10px;
+}
+
+.coin-symbol-badge {
+    display: none;
+    font-size: 10px;
+    padding: 2px 6px;
+}
+
+.price {
+    font-size: 12px;
+}
+
+.change {
+    font-size: 12px;
+}
+}
+
+.change.up {
+    color: #00ff88;
+}
+
+.change.down {
+    color: #ff4d4d;
+}
+
+/* Анимация через GPU */
+@keyframes scroll-ticker {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(-100%, 0, 0);
+    }
+}

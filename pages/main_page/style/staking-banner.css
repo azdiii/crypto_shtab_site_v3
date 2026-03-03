@@ -1,0 +1,243 @@
+.staking-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.staking-banner-box {
+    display: flex;
+    justify-content: space-between;
+    gap: clamp(20px, 2vw, 40px);
+}
+
+@media (max-width: 768px) {
+    .staking-banner-box {
+        justify-content: space-around;
+    }
+}
+@media (max-width: 670px) {
+    .staking-banner-box {
+        flex-direction: column;
+        padding-top: 30px;
+    }
+}
+
+.staking-banner-content {
+    display: flex;
+    flex-direction: column;
+      justify-content: center;
+    gap: clamp(10px, 1vw, 3rem);
+}
+
+
+.staking-banner-title {
+    font-weight: 100;
+    line-height: 1;
+}
+
+.staking-banner-subtitle {
+    line-height: 1;
+    font-weight: 100;
+}
+
+
+.stats-right {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, 1vw, 50px);
+    align-items: flex-end;
+}
+
+@media (max-width: 670px) {
+    .stats-right{
+            align-items: center;
+    }
+}
+
+.stat-pill {
+    background-color: #B7FF00;
+    color: black;
+    padding: clamp(15px, 1.4vw, 30px) clamp(25px, 2.4vw, 50px);
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .stat-pill {
+        padding: 10px 20px;
+        gap: 10px;
+    }
+}
+
+.stat-pill-amount {
+    width: max-content;
+    font-family: 'Oswald';
+    font-weight: 400;
+    font-size: clamp(42px, 4vw, 6rem);
+}
+
+.stat-pill-label {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: clamp(18px, 1.8vw, 2.5rem);
+}
+
+@media (max-width: 1024px) {
+    .stat-pill-amount {
+        font-size: 36px;
+    }
+
+    .stat-pill-label {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .stat-pill-amount {
+        font-size: 36px;
+    }
+
+    .stat-pill-label {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    .stat-pill-amount {
+        font-size: 22px;
+    }
+
+    .stat-pill-label {
+        font-size: 12px;
+    }
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+@media (max-width: 440px) {
+.row {
+    display: flex;
+    gap: 5px;
+}
+}
+.circle-stat {
+    font-family: 'Oswald';
+    background-color: #B7FF00;
+    color: black;
+    padding: clamp(15px, 1.4vw, 30px) clamp(25px, 2.4vw, 50px);
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(42px, 4vw, 6rem);
+    font-weight: 400;
+}
+
+.stat-box {
+    width: max-content;
+    background-color: #1a1a1a;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: clamp(18px, 1.8vw, 2rem);
+    padding: 10px 30px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+    .circle-stat {
+        font-family: 'Oswald';
+        background-color: #B7FF00;
+        color: black;
+        padding: clamp(15px, 1.4vw, 30px) clamp(25px, 2.4vw, 50px);
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 36px;
+        font-weight: 400;
+    }
+
+    .stat-box {
+        width: max-content;
+        background-color: #1a1a1a;
+        font-family: 'Montserrat';
+        font-weight: 400;
+        font-size: 18px;
+        padding: 10px 30px;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .circle-stat {
+        font-family: 'Oswald';
+        background-color: #B7FF00;
+        color: black;
+        padding: 10px 15px;
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 32px;
+        font-weight: 400;
+    }
+
+    .stat-box {
+        width: max-content;
+        background-color: #1a1a1a;
+        font-family: 'Montserrat';
+        font-weight: 400;
+        font-size: clamp(18px, 1.8vw, 2rem);
+        padding: 10px 30px;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 440px) {
+    .circle-stat {
+        font-family: 'Oswald';
+        background-color: #B7FF00;
+        color: black;
+        padding: 10px 15px;
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+        font-weight: 400;
+    }
+
+    .stat-box {
+        width: max-content;
+        background-color: #1a1a1a;
+        font-family: 'Montserrat';
+        font-weight: 400;
+        font-size: 12px;
+        padding: 10px 30px;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+    }
+}

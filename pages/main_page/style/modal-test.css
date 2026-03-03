@@ -1,0 +1,174 @@
+:root {
+  --primary-green: #c1ff00; /* Цвет кнопки */
+  --bg-dark: #121212; /* Темный фон оверлея */
+  --input-bg: rgba(255, 255, 255, 0.05); /* Прозрачный фон инпутов */
+  --text-gray: #a0a0a0;
+}
+
+/* Оверлей (фон за модалкой) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  font-family: 'Inter', sans-serif; /* Похожий шрифт */
+}
+
+/* Контейнер модального окна */
+.modal-content {
+  background: linear-gradient(135deg, #1a2b1a 0%, #0d0d0d 100%);
+  width: 900px;
+  max-width: 95%;
+  border-radius: 20px;
+  position: relative;
+  display: flex;
+  padding: 60px;
+  overflow: hidden;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Кнопка закрытия */
+.close-btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 30px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close-btn:hover {
+  color: #fff;
+}
+
+/* Левая часть с формой */
+.modal-left {
+  flex: 1;
+  z-index: 2;
+}
+
+.modal-left h2 {
+  color: #fff;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.modal-left p {
+  color: var(--text-gray);
+  font-size: 16px;
+  margin-bottom: 40px;
+  line-height: 1.5;
+  max-width: 400px;
+}
+
+/* Стили формы и инпутов */
+.modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+}
+
+.modal__form input {
+  background: var(--input-bg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 18px 20px;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.modal__form input:focus {
+  border-color: var(--primary-green);
+}
+
+/* Обертка для телефона (с флагом) */
+.modal__phone-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.phone-flag {
+  position: absolute;
+  left: 15px;
+  width: 24px;
+  height: 16px;
+  border-radius: 2px;
+}
+
+#modal-phone {
+  width: 100%;
+  padding-left: 55px; /* Место под флаг */
+}
+
+/* Кнопка Отправить */
+.modal__submit {
+  background: var(--primary-green);
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  padding: 18px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.modal__submit:hover {
+  background: #d4ff40;
+  transform: translateY(-2px);
+}
+
+/* Иконка стрелочки (как на скрине) */
+.modal__submit::after {
+  content: '↗';
+  font-size: 20px;
+}
+
+/* Правая часть с картинкой */
+.modal-right-img {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.modal-right-img img {
+  max-width: 120%; /* Чтобы картинка выходила за края как на макете */
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 0 30px rgba(193, 255, 0, 0.2));
+}
+
+/* Адаптив для мобилок */
+@media (max-width: 768px) {
+  .modal-content {
+    flex-direction: column;
+    padding: 30px;
+  }
+  .modal-right-img {
+    display: none; /* Скрываем картинку на малых экранах */
+  }
+}

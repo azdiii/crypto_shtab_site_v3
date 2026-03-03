@@ -1,0 +1,140 @@
+.container.staking {
+    /* position: relative; /* Обязательно! Чтобы мишень позиционировалась относительно этого блока */
+    /* overflow: hidden; Раскомментируй, если мишень будет создавать лишнюю прокрутку вправо */
+    /* padding: 1px clamp(55px, 5vw, 350px); */
+    /* padding-left: clamp(55px, 7vw, 350px); */
+}
+
+.staking__header {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-bottom: clamp(20px, 2vw, 60px);
+    padding-left: clamp(55px, 7vw, 350px);
+}
+
+.staking__title {
+    font-size: clamp(42px, 4vw, 6rem);
+    font-family: 'Oswald';
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.staking__subtitle {
+    font-family: 'Geologica';
+    font-size: clamp(20px, 2vw, 40px);
+    font-weight: 200;
+    padding-bottom: clamp(10px, 1vw, 20px);
+}
+
+.staking-info__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    padding-right: clamp(55px, 7vw, 350px);
+    padding-left: clamp(55px, 7vw, 350px);
+
+}
+
+.staking-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.staking__info-title {
+    font-family: 'Oswald';
+    font-size: clamp(34px, 2vw, 68px);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.staking__info-subtitle {
+    font-family: 'Geologica';
+    font-size: clamp(20px, 1.4vw, 40px);
+    font-weight: 100;
+    padding: 10px;
+}
+
+.staking-info__grid>div {
+    position: relative;
+    /* Чтобы фонарик привязался к блоку */
+    text-align: center;
+    /* Указываем ширину правой границы */
+    border-right: 3px solid;
+    /* Создаем градиент: прозрачный -> насыщенный -> прозрачный */
+    border-image: linear-gradient(to bottom,
+            rgba(183, 255, 0, 0) 0%,
+            rgba(183, 255, 0, 1) 50%,
+            rgba(183, 255, 0, 0) 100%) 1;
+}
+
+/* Обращаемся к предпоследнему диву */
+.staking-info__grid>div:nth-last-child(2) {
+    position: relative;
+}
+
+.staking-info__grid>div:nth-last-child(2)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    /* ДИНАМИКА ТУТ: */
+    right: -80%;
+    /* Вылетает вправо ровно на ширину своего блока */
+    width: 80%;
+    /* Растягивается на всю ширину соседа */
+    height: 90%;
+    /* Высота фонарика — 80% от высоты блока */
+
+    background: radial-gradient(ellipse at left,
+            rgba(183, 255, 0, 0.2) 0%,
+            rgba(183, 255, 0, 0) 80%);
+}
+
+
+.staking-info__grid>div:last-child {
+
+    border-right: none;
+}
+
+
+.button-request {
+    background: #B7FF00;
+    color: #000;
+    border: none;
+    font-size: clamp(10px, 1.3vw, 2rem);
+    /* padding: clamp(8px, 1.2vw, 16px) clamp(20px, 2.1vw, 40px); */
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 2vw, 30px);
+    transition: 0.3s;
+}
+
+
+
+
+
+.darts-target img {
+    width: clamp(200px, 20vw, 450px);
+}
+
+
+.staking-info__footer {
+    display: flex;
+    justify-content: space-between;
+    padding-left: clamp(55px, 7vw, 350px);
+
+}
+
+
+.staking-info__result {
+    position: relative;
+    height: max-content;
+    background-image: url('../assets/fons/staking-info-result-yellow-fon.webp');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
